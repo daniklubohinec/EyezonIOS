@@ -1,0 +1,11 @@
+/* 
+  InfoPlist.strings
+  EyezonBusiness
+
+  Created by Danik Lubohinec on 04.04.2020.
+  Copyright © 2020 Eyezon. All rights reserved.
+*/
+
+"NSCameraUsageDescription" = "İsteklere fotoğraf, video veya canlı yayın yoluyla yanıt verebilmek.";
+
+"NSMicrophoneUsageDescription" = "Diğer kullanıcılarla iletişim kurmak için sesli mesaj gönderebilmek.";

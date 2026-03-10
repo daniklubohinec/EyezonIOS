@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="B32-6L-3EQ">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Splash Screen View Controller-->
+        <scene sceneID="s2s-4h-T9g">
+            <objects>
+                <viewController id="B32-6L-3EQ" customClass="SplashScreenViewController" customModule="EyezonBusiness" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="7Fv-cN-YXb">
+                        <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="pinkBigEye" translatesAutoresizingMaskIntoConstraints="NO" id="igg-x1-S5u">
+                                <rect key="frame" x="139" y="336" width="112" height="112"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="112" id="PRq-Lf-7np"/>
+                                    <constraint firstAttribute="height" constant="112" id="YvU-DW-WKJ"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="eyezonFullLogo" translatesAutoresizingMaskIntoConstraints="NO" id="YF3-OP-jAf">
+                                <rect key="frame" x="119" y="730" width="152" height="48"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="48" id="Iqq-CZ-vd5"/>
+                                    <constraint firstAttribute="width" constant="152" id="k8E-bJ-tVL"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Gv2-Cq-Bcy"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="YF3-OP-jAf" firstAttribute="centerX" secondItem="7Fv-cN-YXb" secondAttribute="centerX" id="73z-h1-hpU"/>
+                            <constraint firstItem="igg-x1-S5u" firstAttribute="centerY" secondItem="7Fv-cN-YXb" secondAttribute="centerY" constant="-30" id="BTe-y8-XGU"/>
+                            <constraint firstItem="igg-x1-S5u" firstAttribute="centerX" secondItem="7Fv-cN-YXb" secondAttribute="centerX" id="Fis-Wq-KE7"/>
+                            <constraint firstItem="Gv2-Cq-Bcy" firstAttribute="bottom" secondItem="YF3-OP-jAf" secondAttribute="bottom" constant="32" id="meF-a7-lfW"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CpK-pX-osw" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-252.17391304347828" y="-216.29464285714286"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="eyezonFullLogo" width="152" height="48"/>
+        <image name="pinkBigEye" width="112" height="112"/>
+    </resources>
+</document>

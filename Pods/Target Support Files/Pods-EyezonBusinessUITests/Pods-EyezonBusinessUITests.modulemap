@@ -1,0 +1,6 @@
+framework module Pods_EyezonBusinessUITests {
+  umbrella header "Pods-EyezonBusinessUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

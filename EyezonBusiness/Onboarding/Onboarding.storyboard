@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_72" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Montserrat-Bold.ttf">
+            <string>Montserrat-Bold</string>
+        </array>
+        <array key="Montserrat-Regular.ttf">
+            <string>Montserrat-Regular</string>
+        </array>
+    </customFonts>
+    <scenes>
+        <!--Onboarding Page View Controller-->
+        <scene sceneID="bf9-CM-Qg2">
+            <objects>
+                <pageViewController autoresizesArchivedViewToFullSize="NO" transitionStyle="scroll" navigationOrientation="horizontal" spineLocation="none" id="laK-fz-uJm" customClass="OnboardingPageViewController" customModule="EyezonBusiness" customModuleProvider="target" sceneMemberID="viewController"/>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="g9H-aj-P3G" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3420" y="-755"/>
+        </scene>
+        <!--First Onboard View Controller-->
+        <scene sceneID="d5E-Z0-0hQ">
+            <objects>
+                <viewController storyboardIdentifier="FirstOnboardViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="iTx-QL-zeI" customClass="FirstOnboardViewController" customModule="EyezonBusiness" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="7gG-1r-Msb">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HND-xH-WF8">
+                                <rect key="frame" x="24" y="483" width="382" height="27"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="27" id="R0P-bu-GKw"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="22"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Subtitle" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KZm-sL-UCb">
+                                <rect key="frame" x="24" y="518" width="382" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="20" id="FDP-dP-vNq"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="15"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalCompressionResistancePriority="749" verticalCompressionResistancePriority="749" image="firstScreenImage" translatesAutoresizingMaskIntoConstraints="NO" id="7sG-rE-cvc">
+                                <rect key="frame" x="0.0" y="59" width="430" height="400"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="7sG-rE-cvc" secondAttribute="height" multiplier="15:16" priority="250" id="7Yu-hF-0rV"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="kLd-H4-RLr"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="KZm-sL-UCb" firstAttribute="top" secondItem="HND-xH-WF8" secondAttribute="bottom" constant="8" id="5c6-KK-hkf"/>
+                            <constraint firstItem="7sG-rE-cvc" firstAttribute="leading" secondItem="kLd-H4-RLr" secondAttribute="leading" id="7Jp-jn-wZf"/>
+                            <constraint firstItem="kLd-H4-RLr" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="KZm-sL-UCb" secondAttribute="bottom" id="B0g-hh-21I"/>
+                            <constraint firstItem="HND-xH-WF8" firstAttribute="leading" secondItem="kLd-H4-RLr" secondAttribute="leading" constant="24" id="DwT-55-cmA"/>
+                            <constraint firstItem="kLd-H4-RLr" firstAttribute="trailing" secondItem="7sG-rE-cvc" secondAttribute="trailing" id="G1w-s6-BTB"/>
+                            <constraint firstItem="kLd-H4-RLr" firstAttribute="trailing" secondItem="KZm-sL-UCb" secondAttribute="trailing" constant="24" id="H8U-PL-5MZ"/>
+                            <constraint firstItem="7sG-rE-cvc" firstAttribute="top" secondItem="kLd-H4-RLr" secondAttribute="top" id="OuU-y1-Y1Y"/>
+                            <constraint firstItem="KZm-sL-UCb" firstAttribute="leading" secondItem="kLd-H4-RLr" secondAttribute="leading" constant="24" id="Tbe-pf-oup"/>
+                            <constraint firstItem="HND-xH-WF8" firstAttribute="top" secondItem="7sG-rE-cvc" secondAttribute="bottom" constant="24" id="mNc-oq-8gz"/>
+                            <constraint firstItem="kLd-H4-RLr" firstAttribute="trailing" secondItem="HND-xH-WF8" secondAttribute="trailing" constant="24" id="r8I-51-IOx"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imageView" destination="7sG-rE-cvc" id="CWU-wH-yMJ"/>
+                        <outlet property="subtitleLabel" destination="KZm-sL-UCb" id="Ml2-JC-iqT"/>
+                        <outlet property="titleLabel" destination="HND-xH-WF8" id="TUg-bR-H2C"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="x5l-qd-iXg" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4223" y="-755"/>
+        </scene>
+        <!--Second Onboard View Controller-->
+        <scene sceneID="B9n-tz-yeZ">
+            <objects>
+                <viewController storyboardIdentifier="SecondOnboardViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="c6y-QW-1Ta" customClass="SecondOnboardViewController" customModule="EyezonBusiness" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Dy8-fK-qyw">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalCompressionResistancePriority="749" verticalCompressionResistancePriority="749" image="secondScreenImage" translatesAutoresizingMaskIntoConstraints="NO" id="suf-J3-wcv">
+                                <rect key="frame" x="0.0" y="59" width="430" height="400"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="suf-J3-wcv" secondAttribute="height" multiplier="15:16" priority="250" id="8ed-U4-8RV"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1Tj-SO-IEi">
+                                <rect key="frame" x="24" y="483" width="382" height="27"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="27" id="YxG-oT-fWj"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="22"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Subtitle" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RZv-oh-7SY">
+                                <rect key="frame" x="24" y="518" width="382" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="20" id="UaM-cy-g8A"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="15"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="kwT-cM-a3r"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="1Tj-SO-IEi" secondAttribute="trailing" constant="24" id="0TQ-oO-4cF"/>
+                            <constraint firstItem="kwT-cM-a3r" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="RZv-oh-7SY" secondAttribute="bottom" id="6dE-rn-UlD"/>
+                            <constraint firstItem="kwT-cM-a3r" firstAttribute="trailing" secondItem="suf-J3-wcv" secondAttribute="trailing" id="6qx-DQ-eUs"/>
+                            <constraint firstItem="1Tj-SO-IEi" firstAttribute="leading" secondItem="kwT-cM-a3r" secondAttribute="leading" constant="24" id="Mx7-km-bES"/>
+                            <constraint firstItem="suf-J3-wcv" firstAttribute="top" secondItem="kwT-cM-a3r" secondAttribute="top" id="Ubs-XP-gTJ"/>
+                            <constraint firstItem="RZv-oh-7SY" firstAttribute="leading" secondItem="kwT-cM-a3r" secondAttribute="leading" constant="24" id="Ux5-zW-gWV"/>
+                            <constraint firstAttribute="trailing" secondItem="RZv-oh-7SY" secondAttribute="trailing" constant="24" id="fPI-Au-hcS"/>
+                            <constraint firstItem="suf-J3-wcv" firstAttribute="leading" secondItem="kwT-cM-a3r" secondAttribute="leading" id="mPS-l6-5iO"/>
+                            <constraint firstItem="RZv-oh-7SY" firstAttribute="top" secondItem="1Tj-SO-IEi" secondAttribute="bottom" constant="8" id="p6u-66-0Xy"/>
+                            <constraint firstItem="1Tj-SO-IEi" firstAttribute="top" secondItem="suf-J3-wcv" secondAttribute="bottom" constant="24" id="yIk-HE-i5O"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imageView" destination="suf-J3-wcv" id="ezE-3j-jOF"/>
+                        <outlet property="subtitleLabel" destination="RZv-oh-7SY" id="Bdx-3w-krz"/>
+                        <outlet property="titleLabel" destination="1Tj-SO-IEi" id="BFL-Lm-ZfE"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7I4-9o-191" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4997" y="-755"/>
+        </scene>
+        <!--Third Onboard View Controller-->
+        <scene sceneID="5ro-q4-zCA">
+            <objects>
+                <viewController storyboardIdentifier="ThirdOnboardViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="gvr-x4-wFl" customClass="ThirdOnboardViewController" customModule="EyezonBusiness" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="FaZ-ho-UX3">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalCompressionResistancePriority="749" verticalCompressionResistancePriority="749" image="thirdScreenImage" translatesAutoresizingMaskIntoConstraints="NO" id="Kji-98-buD">
+                                <rect key="frame" x="0.0" y="59" width="430" height="400"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="Kji-98-buD" secondAttribute="height" multiplier="15:16" priority="250" id="QC5-zg-HW8"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dfb-9a-phW">
+                                <rect key="frame" x="24" y="483" width="382" height="27"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="27" id="vfy-hQ-VGN"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="22"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Subtitle" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1WV-t7-ris">
+                                <rect key="frame" x="24" y="518" width="382" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="20" id="d4J-s1-0m5"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="15"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="b4D-jL-WSf"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="Kji-98-buD" firstAttribute="leading" secondItem="b4D-jL-WSf" secondAttribute="leading" id="1Sv-g0-qTp"/>
+                            <constraint firstItem="Dfb-9a-phW" firstAttribute="leading" secondItem="b4D-jL-WSf" secondAttribute="leading" constant="24" id="2Gf-Tz-zJh"/>
+                            <constraint firstItem="b4D-jL-WSf" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="1WV-t7-ris" secondAttribute="bottom" id="2Vb-Cc-WBw"/>
+                            <constraint firstItem="b4D-jL-WSf" firstAttribute="trailing" secondItem="Dfb-9a-phW" secondAttribute="trailing" constant="24" id="5KS-TL-uZY"/>
+                            <constraint firstAttribute="trailing" secondItem="Kji-98-buD" secondAttribute="trailing" id="7ga-9a-jDu"/>
+                            <constraint firstItem="Dfb-9a-phW" firstAttribute="top" secondItem="Kji-98-buD" secondAttribute="bottom" constant="24" id="Ckl-g0-pnn"/>
+                            <constraint firstItem="b4D-jL-WSf" firstAttribute="trailing" secondItem="1WV-t7-ris" secondAttribute="trailing" constant="24" id="Q19-9w-CWz"/>
+                            <constraint firstItem="1WV-t7-ris" firstAttribute="top" secondItem="Dfb-9a-phW" secondAttribute="bottom" constant="8" id="fJU-Hy-IDa"/>
+                            <constraint firstItem="1WV-t7-ris" firstAttribute="leading" secondItem="b4D-jL-WSf" secondAttribute="leading" constant="24" id="jR9-SZ-5f1"/>
+                            <constraint firstItem="Kji-98-buD" firstAttribute="top" secondItem="b4D-jL-WSf" secondAttribute="top" id="u4A-xe-pMg"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imageView" destination="Kji-98-buD" id="lre-Wa-2No"/>
+                        <outlet property="subtitleLabel" destination="1WV-t7-ris" id="Zl0-9y-2Q8"/>
+                        <outlet property="titleLabel" destination="Dfb-9a-phW" id="QLg-Gx-wZk"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="e1b-GU-S6C" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5765" y="-755"/>
+        </scene>
+        <!--Fourth Onboard View Controller-->
+        <scene sceneID="LcS-Hb-9vc">
+            <objects>
+                <viewController storyboardIdentifier="FourthOnboardViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="Bev-aa-PvM" customClass="FourthOnboardViewController" customModule="EyezonBusiness" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gMo-EC-EQJ">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalCompressionResistancePriority="749" verticalCompressionResistancePriority="749" image="fourthScreenImage" translatesAutoresizingMaskIntoConstraints="NO" id="aAg-7M-LxE">
+                                <rect key="frame" x="0.0" y="59" width="430" height="400"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Qlv-xn-jzI">
+                                <rect key="frame" x="24" y="483" width="382" height="27"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="27" id="zl6-fK-o9E"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="22"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Subtitle" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tzI-VT-Dqd">
+                                <rect key="frame" x="24" y="518" width="382" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="20" id="CHT-Q4-6Bk"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="15"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Peq-M1-upC"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="Peq-M1-upC" firstAttribute="trailing" secondItem="tzI-VT-Dqd" secondAttribute="trailing" constant="24" id="GW0-Q0-CI8"/>
+                            <constraint firstItem="tzI-VT-Dqd" firstAttribute="top" secondItem="Qlv-xn-jzI" secondAttribute="bottom" constant="8" id="IBj-rV-nVz"/>
+                            <constraint firstItem="aAg-7M-LxE" firstAttribute="leading" secondItem="Peq-M1-upC" secondAttribute="leading" id="LtW-or-OHE"/>
+                            <constraint firstItem="aAg-7M-LxE" firstAttribute="width" secondItem="aAg-7M-LxE" secondAttribute="height" multiplier="15:16" priority="250" id="VlA-Jw-dx1"/>
+                            <constraint firstAttribute="trailing" secondItem="aAg-7M-LxE" secondAttribute="trailing" id="Z8y-lX-eae"/>
+                            <constraint firstItem="Qlv-xn-jzI" firstAttribute="top" secondItem="aAg-7M-LxE" secondAttribute="bottom" constant="24" id="cOC-1S-zxL"/>
+                            <constraint firstItem="Qlv-xn-jzI" firstAttribute="leading" secondItem="gMo-EC-EQJ" secondAttribute="leading" constant="24" id="een-f0-ij4"/>
+                            <constraint firstItem="Peq-M1-upC" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="tzI-VT-Dqd" secondAttribute="bottom" id="eiJ-Rt-ZhH"/>
+                            <constraint firstItem="aAg-7M-LxE" firstAttribute="top" secondItem="Peq-M1-upC" secondAttribute="top" id="mzJ-60-Cbe"/>
+                            <constraint firstItem="tzI-VT-Dqd" firstAttribute="leading" secondItem="gMo-EC-EQJ" secondAttribute="leading" constant="24" id="y3Q-aZ-dZ8"/>
+                            <constraint firstItem="Peq-M1-upC" firstAttribute="trailing" secondItem="Qlv-xn-jzI" secondAttribute="trailing" constant="24" id="yfP-4w-6P9"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imageView" destination="aAg-7M-LxE" id="TZt-oh-Jn1"/>
+                        <outlet property="subtitleLabel" destination="tzI-VT-Dqd" id="hId-R9-sEe"/>
+                        <outlet property="titleLabel" destination="Qlv-xn-jzI" id="mSx-Tq-A8r"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="f9D-p4-Z9q" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="6539" y="-755"/>
+        </scene>
+        <!--Fifth Onboard View Controller-->
+        <scene sceneID="eXr-JP-1Sl">
+            <objects>
+                <viewController storyboardIdentifier="FifthOnboardViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="ndo-rx-WWC" customClass="FifthOnboardViewController" customModule="EyezonBusiness" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="GGR-LR-g7l">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalCompressionResistancePriority="749" verticalCompressionResistancePriority="749" image="fifthScreenImage" translatesAutoresizingMaskIntoConstraints="NO" id="kE8-rr-amh">
+                                <rect key="frame" x="0.0" y="59" width="430" height="400"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JLI-nR-kix">
+                                <rect key="frame" x="24" y="483" width="382" height="27"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="27" id="AZw-q1-bM8"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Bold" family="Montserrat" pointSize="22"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Subtitle" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Kvp-Qs-Hp7">
+                                <rect key="frame" x="24" y="518" width="382" height="20"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="20" id="Y4o-GN-6S9"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Montserrat-Regular" family="Montserrat" pointSize="15"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="JUl-ul-cig"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="JUl-ul-cig" firstAttribute="trailing" secondItem="Kvp-Qs-Hp7" secondAttribute="trailing" constant="24" id="1Ik-FH-QDG"/>
+                            <constraint firstItem="Kvp-Qs-Hp7" firstAttribute="top" secondItem="JLI-nR-kix" secondAttribute="bottom" constant="8" id="5bf-nW-da3"/>
+                            <constraint firstItem="JLI-nR-kix" firstAttribute="top" secondItem="kE8-rr-amh" secondAttribute="bottom" constant="24" id="C1i-Q8-Xl4"/>
+                            <constraint firstItem="JUl-ul-cig" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="Kvp-Qs-Hp7" secondAttribute="bottom" id="Jam-GP-FkL"/>
+                            <constraint firstItem="Kvp-Qs-Hp7" firstAttribute="leading" secondItem="JUl-ul-cig" secondAttribute="leading" constant="24" id="LLi-WN-Df4"/>
+                            <constraint firstItem="JLI-nR-kix" firstAttribute="leading" secondItem="JUl-ul-cig" secondAttribute="leading" constant="24" id="MO6-cS-cBq"/>
+                            <constraint firstItem="kE8-rr-amh" firstAttribute="top" secondItem="JUl-ul-cig" secondAttribute="top" id="Mgi-B8-4Ev"/>
+                            <constraint firstItem="JUl-ul-cig" firstAttribute="trailing" secondItem="kE8-rr-amh" secondAttribute="trailing" id="TSi-9J-3dj"/>
+                            <constraint firstItem="kE8-rr-amh" firstAttribute="width" relation="greaterThanOrEqual" secondItem="kE8-rr-amh" secondAttribute="height" multiplier="15:16" priority="250" id="bVB-oK-dKZ"/>
+                            <constraint firstItem="kE8-rr-amh" firstAttribute="leading" secondItem="GGR-LR-g7l" secondAttribute="leading" id="kHe-Xv-Q4A"/>
+                            <constraint firstItem="JUl-ul-cig" firstAttribute="trailing" secondItem="JLI-nR-kix" secondAttribute="trailing" constant="24" id="m9u-QX-4zf"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imageView" destination="kE8-rr-amh" id="0hK-b8-2lc"/>
+                        <outlet property="subtitleLabel" destination="Kvp-Qs-Hp7" id="20u-JD-VTe"/>
+                        <outlet property="titleLabel" destination="JLI-nR-kix" id="DH3-i4-Ysl"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CaP-HL-LuD" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="7320" y="-755"/>
+        </scene>
+        <!--Onboarding View Controller-->
+        <scene sceneID="exr-tM-ZqC">
+            <objects>
+                <viewController storyboardIdentifier="OnboardingViewController" id="bVz-0b-gUz" customClass="OnboardingViewController" customModule="EyezonBusiness" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="rwu-YM-7A7">
+                        <rect key="frame" x="0.0" y="0.0" width="430" height="932"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <containerView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ASm-TW-y9u">
+                                <rect key="frame" x="0.0" y="111" width="430" height="699"/>
+                                <connections>
+                                    <segue destination="laK-fz-uJm" kind="embed" id="VV9-jc-yOY"/>
+                                </connections>
+                            </containerView>
+                            <pageControl opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" numberOfPages="5" translatesAutoresizingMaskIntoConstraints="NO" id="XwI-Er-FJC">
+                                <rect key="frame" x="-14" y="842" width="151.66666666666666" height="26"/>
+                                <color key="pageIndicatorTintColor" name="c787880o36"/>
+                                <color key="currentPageIndicatorTintColor" name="cFF2D55"/>
+                            </pageControl>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="eyezonLogo" translatesAutoresizingMaskIntoConstraints="NO" id="Jj1-fn-YWI">
+                                <rect key="frame" x="24" y="83" width="148" height="28"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="28" id="isg-tu-syp"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wFu-gZ-FfN">
+                                <rect key="frame" x="366" y="834" width="40" height="40"/>
+                                <color key="backgroundColor" name="c1C1C1E"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="9jd-Gb-WId"/>
+                                    <constraint firstAttribute="width" constant="40" id="FVE-To-oqo"/>
+                                </constraints>
+                                <state key="normal" image="whiteRightArrow">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="20"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="boolean" keyPath="layer.masksToBounds" value="YES"/>
+                                </userDefinedRuntimeAttributes>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="dWz-eF-jfi"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="wFu-gZ-FfN" firstAttribute="top" secondItem="ASm-TW-y9u" secondAttribute="bottom" constant="24" id="12O-2M-Hd9"/>
+                            <constraint firstItem="Jj1-fn-YWI" firstAttribute="top" secondItem="dWz-eF-jfi" secondAttribute="top" constant="24" id="8Eg-DR-6Rg"/>
+                            <constraint firstItem="dWz-eF-jfi" firstAttribute="bottom" secondItem="XwI-Er-FJC" secondAttribute="bottom" constant="30" id="AG8-CG-7CK"/>
+                            <constraint firstItem="Jj1-fn-YWI" firstAttribute="leading" secondItem="dWz-eF-jfi" secondAttribute="leading" constant="24" id="Kyq-yS-Yu7"/>
+                            <constraint firstItem="ASm-TW-y9u" firstAttribute="trailing" secondItem="dWz-eF-jfi" secondAttribute="trailing" id="OZK-G7-IpJ"/>
+                            <constraint firstItem="dWz-eF-jfi" firstAttribute="trailing" secondItem="wFu-gZ-FfN" secondAttribute="trailing" constant="24" id="XUo-kr-wmu"/>
+                            <constraint firstItem="dWz-eF-jfi" firstAttribute="bottom" secondItem="wFu-gZ-FfN" secondAttribute="bottom" constant="24" id="YOf-pQ-niD"/>
+                            <constraint firstItem="ASm-TW-y9u" firstAttribute="top" secondItem="Jj1-fn-YWI" secondAttribute="bottom" id="fcT-OV-VKW"/>
+                            <constraint firstItem="XwI-Er-FJC" firstAttribute="leading" secondItem="dWz-eF-jfi" secondAttribute="leading" constant="-14" id="iZt-Ha-bfe"/>
+                            <constraint firstItem="ASm-TW-y9u" firstAttribute="leading" secondItem="dWz-eF-jfi" secondAttribute="leading" id="twH-Sk-egJ"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="nextPageButton" destination="wFu-gZ-FfN" id="jzU-ed-Zpj"/>
+                        <outlet property="pageControl" destination="XwI-Er-FJC" id="d9i-7u-5ze"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="4Bn-u0-KS4" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2657.971014492754" y="-755.35714285714278"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="eyezonLogo" width="148" height="28"/>
+        <image name="fifthScreenImage" width="375" height="400"/>
+        <image name="firstScreenImage" width="375" height="400"/>
+        <image name="fourthScreenImage" width="375" height="400"/>
+        <image name="secondScreenImage" width="375" height="400"/>
+        <image name="thirdScreenImage" width="375" height="400"/>
+        <image name="whiteRightArrow" width="28" height="28"/>
+        <namedColor name="c1C1C1E">
+            <color red="0.10980392156862745" green="0.10980392156862745" blue="0.11764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="c787880o36">
+            <color red="0.47099998593330383" green="0.47099998593330383" blue="0.50199997425079346" alpha="0.36000001430511475" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="cFF2D55">
+            <color red="1" green="0.17647058823529413" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

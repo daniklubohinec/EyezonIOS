@@ -1,0 +1,6 @@
+framework module Pods_EyezonScreenShare {
+  umbrella header "Pods-EyezonScreenShare-umbrella.h"
+
+  export *
+  module * { export * }
+}

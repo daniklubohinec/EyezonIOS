@@ -1,0 +1,6 @@
+framework module FPWCSApi2 {
+  umbrella header "FPWCSApi2.h"
+
+  export *
+  module * { export * }
+}
